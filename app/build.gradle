@@ -8,8 +8,8 @@ android {
         applicationId "org.shou.switchmyslot"
         minSdkVersion 25
         targetSdkVersion 30
-        versionCode 8
-        versionName "0.7.1"
+        versionCode 9
+        versionName "0.8.0"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -18,7 +18,6 @@ android {
         disable 'RestrictedApi'
         abortOnError false
     }
-
 }
 
 dependencies {
